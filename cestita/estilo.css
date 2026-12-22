@@ -1,0 +1,38 @@
+/* Colores de la app Cestita */
+:root {
+  color-scheme: light dark;
+  --papel: #fdfbf5;
+  --texto: #1c2a24;
+  --suave: #55645d;
+  --verde: #006647;
+  --linea: #e4e0d2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel: #121513;
+    --texto: #eceee9;
+    --suave: #a9b4ae;
+    --verde: #54d49e;
+    --linea: #2c332f;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--texto);
+  font: 1.0625rem/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+}
+.ancho { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+main.ancho { padding-block: 1rem; }
+header { background: #ffe697; color: #0f3d2e; }
+header .ancho { display: flex; align-items: center; gap: 1rem; padding-block: 1.25rem; }
+header img { width: 80px; height: 80px; flex: none; }
+h1 { margin: 0; font-family: ui-rounded, system-ui, sans-serif; font-size: 1.75rem; line-height: 1.2; }
+header p { margin: .25rem 0 0; }
+h2 { margin: 2rem 0 .25rem; font-size: 1.1875rem; line-height: 1.35; }
+p { margin: .5rem 0; overflow-wrap: break-word; }
+a { color: var(--verde); }
+.nota { color: var(--suave); }
+footer { margin-top: 3rem; border-top: 1px solid var(--linea); color: var(--suave); }
+footer .ancho { padding-block: 1.25rem; }
